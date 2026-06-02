@@ -1,7 +1,7 @@
 print("Hello, World!")
 
 def greet():
-    return "Hello, class!"
+    return "Hello, class Lizzo is here with lunch for everyone!"
 
 result = greet()
 
